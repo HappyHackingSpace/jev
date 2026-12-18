@@ -1,5 +1,7 @@
 # jev
 
+English · [Kurmancî](README.kmr.md)
+
 Go SDK, CLI, MCP server and agent skill for [TypeSafe](https://typesafe.ai)'s System One API and its
 model, Jev.
 
